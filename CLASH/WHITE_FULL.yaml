@@ -4,23 +4,24 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇪🇪 Эстония VLESS-15b171g.nl7.h1clayd.click-001
+- name: 🇷🇺 Россия VLESS-de.ggssstreaming.ru-001
   type: vless
-  server: 15b171g.nl7.h1clayd.click
+  server: de.ggssstreaming.ru
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 9a9f167d-b461-466f-be50-f0ffd598a6f8
   udp: true
   encryption: none
   tls: true
-  servername: 15b171g.nl7.h1clayd.click
+  servername: de.ggssstreaming.ru
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
+  network: xhttp
+  xhttp-opts:
+    path: /ee445bf63ce1/9a8d6ac6
+    host: de.ggssstreaming.ru
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
+    public-key: n5lmV54wCCknNYie638Ug2NDO-WCqtqVo3Yb7IJ_YkI
+    short-id: f49f0d53a52920da
 - name: 🇷🇺 Россия VLESS-176.108.247.50-002
   type: vless
   server: 176.108.247.50
@@ -54,63 +55,24 @@ proxies:
   reality-opts:
     public-key: bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU
     short-id: aa
-- name: 🇷🇺 Россия VLESS-de.ggssstreaming.ru-004
-  type: vless
-  server: de.ggssstreaming.ru
-  port: 443
-  uuid: 9a9f167d-b461-466f-be50-f0ffd598a6f8
-  udp: true
-  encryption: none
-  tls: true
-  servername: de.ggssstreaming.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: xhttp
-  xhttp-opts:
-    path: /ee445bf63ce1/9a8d6ac6
-    host: de.ggssstreaming.ru
-  reality-opts:
-    public-key: n5lmV54wCCknNYie638Ug2NDO-WCqtqVo3Yb7IJ_YkI
-    short-id: f49f0d53a52920da
-- name: 🇨🇿 Чехия VLESS-103.200.28.8-005
-  type: vless
-  server: 103.200.28.8
-  port: 25812
-  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
-  udp: true
-  encryption: none
-  tls: true
-  servername: cz2.jetstoreapp.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7acacc2cc9d3
-  reality-opts:
-    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-    short-id: 8643513c64b7f35e
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇪🇪 Эстония VLESS-15b171g.nl7.h1clayd.click-001
+  - 🇷🇺 Россия VLESS-de.ggssstreaming.ru-001
   - 🇷🇺 Россия VLESS-176.108.247.50-002
   - 🇷🇺 Россия VLESS-176.108.247.50-003
-  - 🇷🇺 Россия VLESS-de.ggssstreaming.ru-004
-  - 🇨🇿 Чехия VLESS-103.200.28.8-005
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇪🇪 Эстония VLESS-15b171g.nl7.h1clayd.click-001
+  - 🇷🇺 Россия VLESS-de.ggssstreaming.ru-001
   - 🇷🇺 Россия VLESS-176.108.247.50-002
   - 🇷🇺 Россия VLESS-176.108.247.50-003
-  - 🇷🇺 Россия VLESS-de.ggssstreaming.ru-004
-  - 🇨🇿 Чехия VLESS-103.200.28.8-005
 rule-providers:
   ru-rules:
     type: http
