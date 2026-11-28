@@ -4,75 +4,34 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия VLESS-de.ggssstreaming.ru-001
+- name: 🇷🇺 Россия VLESS-82.202.182.12-001
   type: vless
-  server: de.ggssstreaming.ru
-  port: 443
-  uuid: 9a9f167d-b461-466f-be50-f0ffd598a6f8
+  server: 82.202.182.12
+  port: 5269
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
   udp: true
   encryption: none
   tls: true
-  servername: de.ggssstreaming.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: xhttp
-  xhttp-opts:
-    path: /ee445bf63ce1/9a8d6ac6
-    host: de.ggssstreaming.ru
-  reality-opts:
-    public-key: n5lmV54wCCknNYie638Ug2NDO-WCqtqVo3Yb7IJ_YkI
-    short-id: f49f0d53a52920da
-- name: 🇷🇺 Россия VLESS-176.108.247.50-002
-  type: vless
-  server: 176.108.247.50
-  port: 9873
-  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-  udp: true
-  encryption: none
-  tls: true
-  servername: dl.google.com
+  servername: max.ru
   client-fingerprint: qq
   flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
   reality-opts:
-    public-key: bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU
-- name: 🇷🇺 Россия VLESS-176.108.247.50-003
-  type: vless
-  server: 176.108.247.50
-  port: 9882
-  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-  udp: true
-  encryption: none
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-  reality-opts:
-    public-key: bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU
-    short-id: aa
+    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
+    short-id: 9473acb8aaf08627
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия VLESS-de.ggssstreaming.ru-001
-  - 🇷🇺 Россия VLESS-176.108.247.50-002
-  - 🇷🇺 Россия VLESS-176.108.247.50-003
+  - 🇷🇺 Россия VLESS-82.202.182.12-001
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия VLESS-de.ggssstreaming.ru-001
-  - 🇷🇺 Россия VLESS-176.108.247.50-002
-  - 🇷🇺 Россия VLESS-176.108.247.50-003
+  - 🇷🇺 Россия VLESS-82.202.182.12-001
 rule-providers:
   ru-rules:
     type: http
