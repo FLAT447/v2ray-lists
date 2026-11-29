@@ -4,35 +4,21 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия VLESS-82.202.182.12-001
+- name: 🇨🇾 Кипр VLESS-45.15.167.171-001
   type: vless
-  server: 82.202.182.12
-  port: 5269
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  udp: true
-  encryption: none
-  tls: true
-  servername: max.ru
-  client-fingerprint: qq
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
-    short-id: 9473acb8aaf08627
-- name: 🇷🇺 Россия VLESS-188.225.83.89-002
-  type: vless
-  server: 188.225.83.89
+  server: 45.15.167.171
   port: 443
-  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
   udp: true
   encryption: none
   tls: true
-  servername: 188.225.83.89
+  servername: nemicro504.gangtype.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-- name: 🇷🇺 Россия VLESS-188.225.36.178-003
+    public-key: jJL6_Mg1oY5gX6RRRBu_BgoW-pkDQnfajYVEQ3qg_m4
+    short-id: f61b0a5407ee1ccb
+- name: 🇷🇺 Россия VLESS-188.225.36.178-002
   type: vless
   server: 188.225.36.178
   port: 443
@@ -55,18 +41,16 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия VLESS-82.202.182.12-001
-  - 🇷🇺 Россия VLESS-188.225.83.89-002
-  - 🇷🇺 Россия VLESS-188.225.36.178-003
+  - 🇨🇾 Кипр VLESS-45.15.167.171-001
+  - 🇷🇺 Россия VLESS-188.225.36.178-002
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия VLESS-82.202.182.12-001
-  - 🇷🇺 Россия VLESS-188.225.83.89-002
-  - 🇷🇺 Россия VLESS-188.225.36.178-003
+  - 🇨🇾 Кипр VLESS-45.15.167.171-001
+  - 🇷🇺 Россия VLESS-188.225.36.178-002
 rule-providers:
   ru-rules:
     type: http
