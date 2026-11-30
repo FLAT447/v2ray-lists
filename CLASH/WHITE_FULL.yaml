@@ -4,7 +4,21 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия VLESS-188.225.76.103-001
+- name: 🇷🇺 Россия VLESS-151.236.114.141-001
+  type: vless
+  server: 151.236.114.141
+  port: 6443
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  udp: true
+  encryption: none
+  tls: true
+  servername: max.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8
+    short-id: f3e8b2b1
+- name: 🇷🇺 Россия VLESS-188.225.76.103-002
   type: vless
   server: 188.225.76.103
   port: 443
@@ -18,7 +32,58 @@ proxies:
   reality-opts:
     public-key: EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8
     short-id: 24bdc58c105351b9
-- name: 🇦🇪 ОАЭ VLESS-n.polar-tram.online-002
+- name: 🇧🇷 Бразилия VLESS-platform109.golnamakcert.top-003
+  type: vless
+  server: platform109.golnamakcert.top
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /platform109
+    headers:
+      Host: '[''platform109.halalkhor.info'']'
+- name: 🇧🇷 Бразилия VLESS-platform103.golnamakcert.top-004
+  type: vless
+  server: platform103.golnamakcert.top
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /platform103
+- name: 🇷🇺 Россия VLESS-37.18.15.127-005
+  type: vless
+  server: 37.18.15.127
+  port: 444
+  uuid: 7dd69047-047e-422e-a2ba-ed773c34fd1a
+  udp: true
+  encryption: none
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+- name: 🇷🇺 Россия HYSTERIA2-189.74.114.49-006
+  type: hysteria2
+  server: 189.74.114.49
+  port: 54183
+  password: c1a453e0-aead-471c-83ed-f3dbe719a37f
+  udp: true
+  sni: outh.yandex-cloud.org
+- name: 🇦🇪 ОАЭ VLESS-n.polar-tram.online-007
   type: vless
   server: n.polar-tram.online
   port: 41222
@@ -32,21 +97,21 @@ proxies:
   reality-opts:
     public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
     short-id: 9c0a9eaa94e8bb22
-- name: 🇦🇪 ОАЭ VLESS-n.polar-tram.online-003
+- name: 🇷🇺 Россия VLESS-92.51.45.158-008
   type: vless
-  server: n.polar-tram.online
-  port: 41222
-  uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
+  server: 92.51.45.158
+  port: 443
+  uuid: 59ad9710-225f-4af1-a73b-769bf823ef94
   udp: true
   encryption: none
   tls: true
-  servername: sso.passport.yandex.ru
+  servername: static.yandex.net
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
-    short-id: 9c0a9eaa94e8bb22
-- name: 🇳🇱 Нидерланды VLESS-nl2.x8lab.org-004
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
+- name: 🇳🇱 Нидерланды VLESS-nl2.x8lab.org-009
   type: vless
   server: nl2.x8lab.org
   port: 443
@@ -60,35 +125,21 @@ proxies:
   reality-opts:
     public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
     short-id: c44bcdb731f12c41
-- name: 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-005
+- name: 🇮🇷 IR VLESS-c531c583e8df8516.web.vipercloud.ir-010
   type: vless
-  server: b005aet.us13.h1clayd.click
-  port: 443
-  uuid: c10f1664-7c10-4da9-b4bd-93709829fc52
+  server: c531c583e8df8516.web.vipercloud.ir
+  port: 55616
+  uuid: 2d19d0b3-5aa1-4cb6-930b-5b4823d58252
   udp: true
   encryption: none
   tls: true
-  servername: b005aet.us13.h1clayd.click
+  servername: tgju.org
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU
-    short-id: b362b8261b8be88f
-- name: 🇷🇺 Россия VLESS-147.45.224.133-006
-  type: vless
-  server: 147.45.224.133
-  port: 443
-  uuid: 59ad9710-225f-4af1-a73b-769bf823ef94
-  udp: true
-  encryption: none
-  tls: true
-  servername: static.yandex.net
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
-- name: 🇰🇿 Казахстан VLESS-kz.x8lab.org-007
+    public-key: C4aTEcVgv3AtjBYkDI-I9CNJ34QvDwcPOxDNm1BnXCo
+    short-id: ed73e89053e55dbe
+- name: 🇰🇿 Казахстан VLESS-kz.x8lab.org-011
   type: vless
   server: kz.x8lab.org
   port: 443
@@ -106,9 +157,9 @@ proxies:
   reality-opts:
     public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
     short-id: c44bcdb731f12c41
-- name: 🇷🇺 Россия VLESS-92.51.45.158-008
+- name: 🇷🇺 Россия VLESS-147.45.224.133-012
   type: vless
-  server: 92.51.45.158
+  server: 147.45.224.133
   port: 443
   uuid: 59ad9710-225f-4af1-a73b-769bf823ef94
   udp: true
@@ -120,7 +171,35 @@ proxies:
   reality-opts:
     public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
     short-id: c44bcdb731f12c41
-- name: 🇷🇺 Россия VLESS-213.183.45.22-009
+- name: 🇩🇪 Германия VLESS-45.86.158.162-013
+  type: vless
+  server: 45.86.158.162
+  port: 443
+  uuid: c10f1664-7c10-4da9-b4bd-93709829fc52
+  udp: true
+  encryption: none
+  tls: true
+  servername: b005aet.us13.h1clayd.click
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU
+    short-id: b362b8261b8be88f
+- name: 🇦🇪 ОАЭ VLESS-31.58.191.71-014
+  type: vless
+  server: 31.58.191.71
+  port: 41222
+  uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
+  udp: true
+  encryption: none
+  tls: true
+  servername: sso.passport.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
+    short-id: 9c0a9eaa94e8bb22
+- name: 🇷🇺 Россия VLESS-213.183.45.22-015
   type: vless
   server: 213.183.45.22
   port: 8553
@@ -134,7 +213,21 @@ proxies:
   reality-opts:
     public-key: puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI
     short-id: 0c519095
-- name: 🇷🇺 Россия VLESS-213.183.45.22-010
+- name: 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-016
+  type: vless
+  server: b005aet.us13.h1clayd.click
+  port: 443
+  uuid: c10f1664-7c10-4da9-b4bd-93709829fc52
+  udp: true
+  encryption: none
+  tls: true
+  servername: b005aet.us13.h1clayd.click
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU
+    short-id: b362b8261b8be88f
+- name: 🇷🇺 Россия VLESS-213.183.45.22-017
   type: vless
   server: 213.183.45.22
   port: 8565
@@ -148,21 +241,21 @@ proxies:
   reality-opts:
     public-key: zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0
     short-id: 82721ffd
-- name: 🇮🇷 IR VLESS-c531c583e8df8516.web.vipercloud.ir-011
+- name: 🇦🇪 ОАЭ VLESS-m.polar-tram.online-018
   type: vless
-  server: c531c583e8df8516.web.vipercloud.ir
-  port: 55616
-  uuid: 2d19d0b3-5aa1-4cb6-930b-5b4823d58252
+  server: m.polar-tram.online
+  port: 443
+  uuid: c14b8693-79b6-561a-bea5-b831b4220080
   udp: true
   encryption: none
   tls: true
-  servername: tgju.org
+  servername: m.polar-tram.online
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: C4aTEcVgv3AtjBYkDI-I9CNJ34QvDwcPOxDNm1BnXCo
-    short-id: ed73e89053e55dbe
-- name: 🇫🇮 Финляндия VLESS-a54ef1x.fi19.h1clayd.shop-012
+    public-key: NltGYviwBgvbJ7O_6ZYQtP5wX7IZsFjMEweAvWy_eBI
+    short-id: f78ccf4fd0f2fbc8
+- name: 🇫🇮 Финляндия VLESS-a54ef1x.fi19.h1clayd.shop-019
   type: vless
   server: a54ef1x.fi19.h1clayd.shop
   port: 443
@@ -180,75 +273,56 @@ proxies:
   reality-opts:
     public-key: DoDHQ6sgv2-RjNBmxHH5igEP_z6eydjivGb1OxU1oUU
     short-id: 0b8d439fb85cc389
-- name: 🇷🇺 Россия VLESS-188.225.34.178-013
-  type: vless
-  server: 188.225.34.178
-  port: 444
-  uuid: dbfe4795-b506-4b65-93e5-c2b786aac168
-  udp: true
-  encryption: none
-  tls: true
-  servername: plux.ddoijtt3.cfd
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Eshe0_43fc0_BAZ8YpBDU6BlaFcMhK5fKsGYNnK7xiM
-- name: 🇷🇺 Россия VLESS-37.18.15.127-014
-  type: vless
-  server: 37.18.15.127
-  port: 444
-  uuid: 7dd69047-047e-422e-a2ba-ed773c34fd1a
-  udp: true
-  encryption: none
-  tls: true
-  servername: passport.yandex.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия VLESS-188.225.76.103-001
-  - 🇦🇪 ОАЭ VLESS-n.polar-tram.online-002
-  - 🇦🇪 ОАЭ VLESS-n.polar-tram.online-003
-  - 🇳🇱 Нидерланды VLESS-nl2.x8lab.org-004
-  - 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-005
-  - 🇷🇺 Россия VLESS-147.45.224.133-006
-  - 🇰🇿 Казахстан VLESS-kz.x8lab.org-007
+  - 🇷🇺 Россия VLESS-151.236.114.141-001
+  - 🇷🇺 Россия VLESS-188.225.76.103-002
+  - 🇧🇷 Бразилия VLESS-platform109.golnamakcert.top-003
+  - 🇧🇷 Бразилия VLESS-platform103.golnamakcert.top-004
+  - 🇷🇺 Россия VLESS-37.18.15.127-005
+  - 🇷🇺 Россия HYSTERIA2-189.74.114.49-006
+  - 🇦🇪 ОАЭ VLESS-n.polar-tram.online-007
   - 🇷🇺 Россия VLESS-92.51.45.158-008
-  - 🇷🇺 Россия VLESS-213.183.45.22-009
-  - 🇷🇺 Россия VLESS-213.183.45.22-010
-  - 🇮🇷 IR VLESS-c531c583e8df8516.web.vipercloud.ir-011
-  - 🇫🇮 Финляндия VLESS-a54ef1x.fi19.h1clayd.shop-012
-  - 🇷🇺 Россия VLESS-188.225.34.178-013
-  - 🇷🇺 Россия VLESS-37.18.15.127-014
+  - 🇳🇱 Нидерланды VLESS-nl2.x8lab.org-009
+  - 🇮🇷 IR VLESS-c531c583e8df8516.web.vipercloud.ir-010
+  - 🇰🇿 Казахстан VLESS-kz.x8lab.org-011
+  - 🇷🇺 Россия VLESS-147.45.224.133-012
+  - 🇩🇪 Германия VLESS-45.86.158.162-013
+  - 🇦🇪 ОАЭ VLESS-31.58.191.71-014
+  - 🇷🇺 Россия VLESS-213.183.45.22-015
+  - 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-016
+  - 🇷🇺 Россия VLESS-213.183.45.22-017
+  - 🇦🇪 ОАЭ VLESS-m.polar-tram.online-018
+  - 🇫🇮 Финляндия VLESS-a54ef1x.fi19.h1clayd.shop-019
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия VLESS-188.225.76.103-001
-  - 🇦🇪 ОАЭ VLESS-n.polar-tram.online-002
-  - 🇦🇪 ОАЭ VLESS-n.polar-tram.online-003
-  - 🇳🇱 Нидерланды VLESS-nl2.x8lab.org-004
-  - 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-005
-  - 🇷🇺 Россия VLESS-147.45.224.133-006
-  - 🇰🇿 Казахстан VLESS-kz.x8lab.org-007
+  - 🇷🇺 Россия VLESS-151.236.114.141-001
+  - 🇷🇺 Россия VLESS-188.225.76.103-002
+  - 🇧🇷 Бразилия VLESS-platform109.golnamakcert.top-003
+  - 🇧🇷 Бразилия VLESS-platform103.golnamakcert.top-004
+  - 🇷🇺 Россия VLESS-37.18.15.127-005
+  - 🇷🇺 Россия HYSTERIA2-189.74.114.49-006
+  - 🇦🇪 ОАЭ VLESS-n.polar-tram.online-007
   - 🇷🇺 Россия VLESS-92.51.45.158-008
-  - 🇷🇺 Россия VLESS-213.183.45.22-009
-  - 🇷🇺 Россия VLESS-213.183.45.22-010
-  - 🇮🇷 IR VLESS-c531c583e8df8516.web.vipercloud.ir-011
-  - 🇫🇮 Финляндия VLESS-a54ef1x.fi19.h1clayd.shop-012
-  - 🇷🇺 Россия VLESS-188.225.34.178-013
-  - 🇷🇺 Россия VLESS-37.18.15.127-014
+  - 🇳🇱 Нидерланды VLESS-nl2.x8lab.org-009
+  - 🇮🇷 IR VLESS-c531c583e8df8516.web.vipercloud.ir-010
+  - 🇰🇿 Казахстан VLESS-kz.x8lab.org-011
+  - 🇷🇺 Россия VLESS-147.45.224.133-012
+  - 🇩🇪 Германия VLESS-45.86.158.162-013
+  - 🇦🇪 ОАЭ VLESS-31.58.191.71-014
+  - 🇷🇺 Россия VLESS-213.183.45.22-015
+  - 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-016
+  - 🇷🇺 Россия VLESS-213.183.45.22-017
+  - 🇦🇪 ОАЭ VLESS-m.polar-tram.online-018
+  - 🇫🇮 Финляндия VLESS-a54ef1x.fi19.h1clayd.shop-019
 rule-providers:
   ru-rules:
     type: http
