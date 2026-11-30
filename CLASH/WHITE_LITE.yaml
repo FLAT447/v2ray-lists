@@ -4,49 +4,21 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия VLESS-151.236.114.141-001
+- name: 🇨🇾 Кипр VLESS-45.92.143.5-001
   type: vless
-  server: 151.236.114.141
-  port: 6443
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  server: 45.92.143.5
+  port: 443
+  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
   udp: true
   encryption: none
   tls: true
-  servername: max.ru
-  client-fingerprint: firefox
+  servername: b2f3fet.tr2.h1clayd.click
+  client-fingerprint: edge
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8
-    short-id: f3e8b2b1
-- name: 🇧🇷 Бразилия VLESS-platform109.golnamakcert.top-002
-  type: vless
-  server: platform109.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /platform109
-    headers:
-      Host: '[''platform109.halalkhor.info'']'
-- name: 🇧🇷 Бразилия VLESS-platform103.golnamakcert.top-003
-  type: vless
-  server: platform103.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /platform103
-- name: 🇷🇺 Россия VLESS-213.183.45.22-004
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+    short-id: 246659a22149b0bf
+- name: 🇷🇺 Россия VLESS-213.183.45.22-002
   type: vless
   server: 213.183.45.22
   port: 8553
@@ -66,20 +38,16 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия VLESS-151.236.114.141-001
-  - 🇧🇷 Бразилия VLESS-platform109.golnamakcert.top-002
-  - 🇧🇷 Бразилия VLESS-platform103.golnamakcert.top-003
-  - 🇷🇺 Россия VLESS-213.183.45.22-004
+  - 🇨🇾 Кипр VLESS-45.92.143.5-001
+  - 🇷🇺 Россия VLESS-213.183.45.22-002
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия VLESS-151.236.114.141-001
-  - 🇧🇷 Бразилия VLESS-platform109.golnamakcert.top-002
-  - 🇧🇷 Бразилия VLESS-platform103.golnamakcert.top-003
-  - 🇷🇺 Россия VLESS-213.183.45.22-004
+  - 🇨🇾 Кипр VLESS-45.92.143.5-001
+  - 🇷🇺 Россия VLESS-213.183.45.22-002
 rule-providers:
   ru-rules:
     type: http
