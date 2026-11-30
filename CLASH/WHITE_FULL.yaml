@@ -4,7 +4,21 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇨🇾 Кипр VLESS-45.92.143.5-001
+- name: 🇷🇺 Россия VLESS-188.225.76.103-001
+  type: vless
+  server: 188.225.76.103
+  port: 443
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+  udp: true
+  encryption: none
+  tls: true
+  servername: noda2.worldfly.io
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8
+    short-id: 24bdc58c105351b9
+- name: 🇨🇾 Кипр VLESS-45.92.143.5-002
   type: vless
   server: 45.92.143.5
   port: 443
@@ -18,7 +32,7 @@ proxies:
   reality-opts:
     public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
     short-id: 246659a22149b0bf
-- name: 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-002
+- name: 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-003
   type: vless
   server: b005aet.us13.h1clayd.click
   port: 443
@@ -32,20 +46,6 @@ proxies:
   reality-opts:
     public-key: pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU
     short-id: b362b8261b8be88f
-- name: 🇹🇷 Турция VLESS-static.lormit.digital-003
-  type: vless
-  server: static.lormit.digital
-  port: 443
-  uuid: 9c69546a-e435-4037-bc63-f9e5829a8be3
-  udp: true
-  encryption: none
-  tls: true
-  servername: static.lormit.digital
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI
-    short-id: 9f07e56cfce2b9a3
 - name: 🇺🇸 США VLESS-static.amberlo.pro-004
   type: vless
   server: static.amberlo.pro
@@ -60,21 +60,7 @@ proxies:
   reality-opts:
     public-key: C98lmNMA2tOCRtKoHKIthOpgUQ4iOPHwm60fKo9IChE
     short-id: 6db791ad6c8fda8e
-- name: 🇷🇺 Россия VLESS-188.225.76.103-005
-  type: vless
-  server: 188.225.76.103
-  port: 443
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-  udp: true
-  encryption: none
-  tls: true
-  servername: noda2.worldfly.io
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8
-    short-id: 24bdc58c105351b9
-- name: 🇷🇺 Россия VLESS-185.86.147.85-006
+- name: 🇷🇺 Россия VLESS-185.86.147.85-005
   type: vless
   server: 185.86.147.85
   port: 48123
@@ -88,30 +74,44 @@ proxies:
   reality-opts:
     public-key: h3PxQ32Z6lviFIFgoCIZH2H9Px_4wm-jHSINA1sY_yQ
     short-id: cf6a9710478b871b
+- name: 🇷🇺 Россия VLESS-178.248.232.105-006
+  type: vless
+  server: 178.248.232.105
+  port: 55443
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
+  udp: true
+  encryption: none
+  tls: true
+  servername: rutube.ru
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo
+    short-id: 228c1a2e913d1f05
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇨🇾 Кипр VLESS-45.92.143.5-001
-  - 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-002
-  - 🇹🇷 Турция VLESS-static.lormit.digital-003
+  - 🇷🇺 Россия VLESS-188.225.76.103-001
+  - 🇨🇾 Кипр VLESS-45.92.143.5-002
+  - 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-003
   - 🇺🇸 США VLESS-static.amberlo.pro-004
-  - 🇷🇺 Россия VLESS-188.225.76.103-005
-  - 🇷🇺 Россия VLESS-185.86.147.85-006
+  - 🇷🇺 Россия VLESS-185.86.147.85-005
+  - 🇷🇺 Россия VLESS-178.248.232.105-006
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇨🇾 Кипр VLESS-45.92.143.5-001
-  - 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-002
-  - 🇹🇷 Турция VLESS-static.lormit.digital-003
+  - 🇷🇺 Россия VLESS-188.225.76.103-001
+  - 🇨🇾 Кипр VLESS-45.92.143.5-002
+  - 🇩🇪 Германия VLESS-b005aet.us13.h1clayd.click-003
   - 🇺🇸 США VLESS-static.amberlo.pro-004
-  - 🇷🇺 Россия VLESS-188.225.76.103-005
-  - 🇷🇺 Россия VLESS-185.86.147.85-006
+  - 🇷🇺 Россия VLESS-185.86.147.85-005
+  - 🇷🇺 Россия VLESS-178.248.232.105-006
 rule-providers:
   ru-rules:
     type: http
