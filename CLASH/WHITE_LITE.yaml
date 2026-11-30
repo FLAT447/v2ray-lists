@@ -35,23 +35,27 @@ proxies:
   reality-opts:
     public-key: bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU
     short-id: aabb
-- name: 🇷🇺 Россия VLESS-82.202.179.113-003
+- name: 🇷🇺 Россия VLESS-188.225.76.183-003
   type: vless
-  server: 82.202.179.113
+  server: 188.225.76.183
   port: 443
-  uuid: 081fa8c0-724c-4b0a-aa76-6380ec91b387
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
   udp: true
   encryption: none
   tls: true
-  servername: h5.smart-life.agency
+  servername: noda2.worldfly.io
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: google.storage.v2.Storage
   reality-opts:
-    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
-    short-id: 316d0a3751f3122d
+    public-key: EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8
+    short-id: 24bdc58c105351b9
+- name: 🇷🇺 Россия HYSTERIA2-37.18.15.116-004
+  type: hysteria2
+  server: 37.18.15.116
+  port: 5555
+  password: 55f3f429-0b7d-489e-b2c4-3a735ac5a405
+  udp: true
+  sni: wl11.white-dns.cloud
 proxy-groups:
 - name: PROXY
   type: select
@@ -60,7 +64,8 @@ proxy-groups:
   - DIRECT
   - 🇨🇾 Кипр VLESS-45.92.143.5-001
   - 🇷🇺 Россия VLESS-212.233.121.22-002
-  - 🇷🇺 Россия VLESS-82.202.179.113-003
+  - 🇷🇺 Россия VLESS-188.225.76.183-003
+  - 🇷🇺 Россия HYSTERIA2-37.18.15.116-004
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,7 +74,8 @@ proxy-groups:
   proxies:
   - 🇨🇾 Кипр VLESS-45.92.143.5-001
   - 🇷🇺 Россия VLESS-212.233.121.22-002
-  - 🇷🇺 Россия VLESS-82.202.179.113-003
+  - 🇷🇺 Россия VLESS-188.225.76.183-003
+  - 🇷🇺 Россия HYSTERIA2-37.18.15.116-004
 rule-providers:
   ru-rules:
     type: http
