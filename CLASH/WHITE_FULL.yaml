@@ -4,7 +4,24 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия VLESS-b99f90x.es2.hopnode.icu-001
+- name: 🇷🇺 Россия VLESS-ec5a2bg.es2.hopnode.icu-001
+  type: vless
+  server: ec5a2bg.es2.hopnode.icu
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  encryption: none
+  tls: true
+  servername: ec5a2bg.es2.hopnode.icu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+- name: 🇷🇺 Россия VLESS-b99f90x.es2.hopnode.icu-002
   type: vless
   server: b99f90x.es2.hopnode.icu
   port: 443
@@ -22,23 +39,6 @@ proxies:
   reality-opts:
     public-key: tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ
     short-id: dcbb9788acdda38b
-- name: 🇷🇺 Россия VLESS-ec5a2bg.es2.hopnode.icu-002
-  type: vless
-  server: ec5a2bg.es2.hopnode.icu
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  encryption: none
-  tls: true
-  servername: ec5a2bg.es2.hopnode.icu
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
 - name: 🇷🇺 Россия VLESS-85.198.97.62-003
   type: vless
   server: 85.198.97.62
@@ -57,24 +57,43 @@ proxies:
   reality-opts:
     public-key: 0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M
     short-id: a1b2c3d4
+- name: 🇷🇺 Россия VLESS-h23.smart-life.agency-004
+  type: vless
+  server: h23.smart-life.agency
+  port: 443
+  uuid: ada7e824-5efe-46f9-bbe9-0568f7798800
+  udp: true
+  encryption: none
+  tls: true
+  servername: h23.smart-life.agency
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: google.storage.v2.Storage
+  reality-opts:
+    public-key: 1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw
+    short-id: 70c20a2f5a7d542e
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия VLESS-b99f90x.es2.hopnode.icu-001
-  - 🇷🇺 Россия VLESS-ec5a2bg.es2.hopnode.icu-002
+  - 🇷🇺 Россия VLESS-ec5a2bg.es2.hopnode.icu-001
+  - 🇷🇺 Россия VLESS-b99f90x.es2.hopnode.icu-002
   - 🇷🇺 Россия VLESS-85.198.97.62-003
+  - 🇷🇺 Россия VLESS-h23.smart-life.agency-004
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия VLESS-b99f90x.es2.hopnode.icu-001
-  - 🇷🇺 Россия VLESS-ec5a2bg.es2.hopnode.icu-002
+  - 🇷🇺 Россия VLESS-ec5a2bg.es2.hopnode.icu-001
+  - 🇷🇺 Россия VLESS-b99f90x.es2.hopnode.icu-002
   - 🇷🇺 Россия VLESS-85.198.97.62-003
+  - 🇷🇺 Россия VLESS-h23.smart-life.agency-004
 rule-providers:
   ru-rules:
     type: http
