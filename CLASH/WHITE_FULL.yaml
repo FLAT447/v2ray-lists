@@ -4,20 +4,20 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇧🇪 Бельгия VLESS-ee-tcp.h1.vpnprime.ru-001
+- name: 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
   type: vless
-  server: ee-tcp.h1.vpnprime.ru
+  server: 71b840t.de7.h1clayd.click
   port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
   udp: true
   encryption: none
   tls: true
-  servername: 4d4f0et.ee5.safetunn.shop
+  servername: 71b840t.de7.h1clayd.click
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
 - name: 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
   type: vless
   server: 71b840t.de7.h1clayd.click
@@ -32,38 +32,22 @@ proxies:
   reality-opts:
     public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
     short-id: e572b6579ea525d4
-- name: 🇰🇿 Казахстан VLESS-176.12.79.55-003
-  type: vless
-  server: 176.12.79.55
-  port: 443
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-  udp: true
-  encryption: none
-  tls: true
-  servername: kz2.s812331.shop
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
-    short-id: a42edba9fd083572
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇧🇪 Бельгия VLESS-ee-tcp.h1.vpnprime.ru-001
+  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
   - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
-  - 🇰🇿 Казахстан VLESS-176.12.79.55-003
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇧🇪 Бельгия VLESS-ee-tcp.h1.vpnprime.ru-001
+  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
   - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
-  - 🇰🇿 Казахстан VLESS-176.12.79.55-003
 rule-providers:
   ru-rules:
     type: http
