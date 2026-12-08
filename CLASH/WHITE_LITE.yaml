@@ -4,7 +4,21 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
+- name: 🇧🇪 Бельгия VLESS-ee-tcp.h1.vpnprime.ru-001
+  type: vless
+  server: ee-tcp.h1.vpnprime.ru
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  udp: true
+  encryption: none
+  tls: true
+  servername: 4d4f0et.ee5.safetunn.shop
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+- name: 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
   type: vless
   server: 71b840t.de7.h1clayd.click
   port: 443
@@ -18,59 +32,38 @@ proxies:
   reality-opts:
     public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
     short-id: e572b6579ea525d4
-- name: 🇵🇱 Польша VLESS-91.193.18.72-002
+- name: 🇰🇿 Казахстан VLESS-176.12.79.55-003
   type: vless
-  server: 91.193.18.72
+  server: 176.12.79.55
   port: 443
-  uuid: f83188ee-b78d-4a79-8345-692832b9dfc9
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
   udp: true
   encryption: none
   tls: true
-  servername: 1d26beg.fi20.hopnode.icu
+  servername: kz2.s812331.shop
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 61545b06ab79
   reality-opts:
-    public-key: TGOmiUnget78dwEpYneFUHdGj99FAyPK4HRnD_Pern4
-    short-id: 18dbafd9c9c8a645
-- name: 🇷🇺 Россия VLESS-85.198.97.62-003
-  type: vless
-  server: 85.198.97.62
-  port: 444
-  uuid: 835854ab-6aa9-4f7e-8ac9-22ce704b7022
-  udp: true
-  encryption: none
-  tls: true
-  servername: ads.x5.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: xhttp
-  xhttp-opts:
-    path: /grpc
-    host: ads.x5.ru
-  reality-opts:
-    public-key: 0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M
-    short-id: a1b2c3d4
+    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+    short-id: a42edba9fd083572
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
-  - 🇵🇱 Польша VLESS-91.193.18.72-002
-  - 🇷🇺 Россия VLESS-85.198.97.62-003
+  - 🇧🇪 Бельгия VLESS-ee-tcp.h1.vpnprime.ru-001
+  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
+  - 🇰🇿 Казахстан VLESS-176.12.79.55-003
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
-  - 🇵🇱 Польша VLESS-91.193.18.72-002
-  - 🇷🇺 Россия VLESS-85.198.97.62-003
+  - 🇧🇪 Бельгия VLESS-ee-tcp.h1.vpnprime.ru-001
+  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
+  - 🇰🇿 Казахстан VLESS-176.12.79.55-003
 rule-providers:
   ru-rules:
     type: http
