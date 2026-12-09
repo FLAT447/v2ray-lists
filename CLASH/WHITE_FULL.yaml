@@ -4,11 +4,11 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия HYSTERIA2-189.74.114.195-001
+- name: 🇷🇺 Россия HYSTERIA2-189.74.114.163-001
   type: hysteria2
-  server: 189.74.114.195
+  server: 189.74.114.163
   port: 54183
-  password: 6c1d09e4-776e-43fd-99b6-ce7fec83f073
+  password: 44f8a14f-9313-4eb3-9820-2dde4fff0f0a
   udp: true
   sni: api.nevelport.top
 - name: 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
@@ -25,23 +25,20 @@ proxies:
   reality-opts:
     public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
     short-id: e572b6579ea525d4
-- name: 🇷🇺 Россия VLESS-176.108.243.97-003
+- name: 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-003
   type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  server: ee-tcp.h1.vpnprime.ru
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   udp: true
   encryption: none
   tls: true
-  servername: dl.google.com
+  servername: 4d4f0et.ee5.safetunn.shop
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
   reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
 - name: 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-004
   type: vless
   server: 71b840t.de7.h1clayd.click
@@ -70,44 +67,47 @@ proxies:
   reality-opts:
     public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
     short-id: 9169314a19131b2f
-- name: 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-006
+- name: 🇷🇺 Россия VLESS-176.108.243.97-006
   type: vless
-  server: ee-tcp.h1.vpnprime.ru
-  port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
   udp: true
   encryption: none
   tls: true
-  servername: 4d4f0et.ee5.safetunn.shop
+  servername: dl.google.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия HYSTERIA2-189.74.114.195-001
+  - 🇷🇺 Россия HYSTERIA2-189.74.114.163-001
   - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
-  - 🇷🇺 Россия VLESS-176.108.243.97-003
+  - 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-003
   - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-004
   - 🇧🇾 Беларусь VLESS-144.31.131.7-005
-  - 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-006
+  - 🇷🇺 Россия VLESS-176.108.243.97-006
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия HYSTERIA2-189.74.114.195-001
+  - 🇷🇺 Россия HYSTERIA2-189.74.114.163-001
   - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-002
-  - 🇷🇺 Россия VLESS-176.108.243.97-003
+  - 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-003
   - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-004
   - 🇧🇾 Беларусь VLESS-144.31.131.7-005
-  - 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-006
+  - 🇷🇺 Россия VLESS-176.108.243.97-006
 rule-providers:
   ru-rules:
     type: http
