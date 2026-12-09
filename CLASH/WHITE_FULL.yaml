@@ -4,20 +4,20 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
+- name: 🇧🇾 Беларусь VLESS-144.31.131.7-001
   type: vless
-  server: 71b840t.de7.h1clayd.click
+  server: 144.31.131.7
   port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   udp: true
   encryption: none
   tls: true
-  servername: 71b840t.de7.h1clayd.click
+  servername: by1.nfnpx.online
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
+    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
+    short-id: 9169314a19131b2f
 - name: 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-002
   type: vless
   server: ee-tcp.h1.vpnprime.ru
@@ -32,73 +32,22 @@ proxies:
   reality-opts:
     public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
     short-id: e8295d03424ff37a
-- name: 🇧🇾 Беларусь VLESS-144.31.131.7-003
-  type: vless
-  server: 144.31.131.7
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  encryption: none
-  tls: true
-  servername: by1.nfnpx.online
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
-    short-id: 9169314a19131b2f
-- name: 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-004
-  type: vless
-  server: 71b840t.de7.h1clayd.click
-  port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  udp: true
-  encryption: none
-  tls: true
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-- name: 🇷🇺 Россия VLESS-176.108.243.97-005
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  encryption: none
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
+  - 🇧🇾 Беларусь VLESS-144.31.131.7-001
   - 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-002
-  - 🇧🇾 Беларусь VLESS-144.31.131.7-003
-  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-004
-  - 🇷🇺 Россия VLESS-176.108.243.97-005
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-001
+  - 🇧🇾 Беларусь VLESS-144.31.131.7-001
   - 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-002
-  - 🇧🇾 Беларусь VLESS-144.31.131.7-003
-  - 🇬🇧 Великобритания VLESS-71b840t.de7.h1clayd.click-004
-  - 🇷🇺 Россия VLESS-176.108.243.97-005
 rule-providers:
   ru-rules:
     type: http
