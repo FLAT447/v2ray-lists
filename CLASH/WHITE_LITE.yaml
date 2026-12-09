@@ -4,50 +4,118 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇧🇾 Беларусь VLESS-144.31.131.7-001
+- name: 🇷🇺 Россия VLESS-62.109.24.91-001
   type: vless
-  server: 144.31.131.7
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  server: 62.109.24.91
+  port: 9449
+  uuid: fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241
   udp: true
   encryption: none
   tls: true
-  servername: by1.nfnpx.online
+  servername: a.webcraft-lab.org
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
-    short-id: 9169314a19131b2f
-- name: 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-002
+    public-key: uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ
+    short-id: cd02457b7409923f
+- name: 🇷🇺 Россия VLESS-217.16.31.193-002
   type: vless
-  server: ee-tcp.h1.vpnprime.ru
-  port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  server: 217.16.31.193
+  port: 52265
+  uuid: 5788c099-b46c-470b-b984-11a31a67ac64
   udp: true
   encryption: none
   tls: true
-  servername: 4d4f0et.ee5.safetunn.shop
+  servername: www.bing.com
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  reality-opts:
+    public-key: 1A6Rv3MjIbi_0B2WchTlrS2k2IkDw-UxmTuV6A6S3Ew
+- name: 🇩🇪 Германия VLESS-5.231.240.131-003
+  type: vless
+  server: 5.231.240.131
+  port: 8444
+  uuid: 11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf
+  udp: true
+  encryption: none
+  tls: true
+  servername: storage.yandex.ru
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
+    public-key: 3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4
+    short-id: 9f3c71a2b8d4e5f6
+- name: 🇪🇸 Испания VLESS-es.menzyla.ru-004
+  type: vless
+  server: es.menzyla.ru
+  port: 443
+  uuid: 61efbc97-887b-468b-bca3-b25005b81e51
+  udp: true
+  encryption: none
+  tls: true
+  servername: es.filezix.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: GPqiWBYszlO27yHpw09at0QVptpRG_a1bqSZqob833I
+    short-id: e1fc0015ba318ec1
+- name: 🇩🇪 Германия VLESS-5.231.240.131-005
+  type: vless
+  server: 5.231.240.131
+  port: 2087
+  uuid: 11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf
+  udp: true
+  encryption: none
+  tls: true
+  servername: storage.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4
+    short-id: 9f3c71a2b8d4e5f6
+- name: 🇸🇨 SC VLESS-ss.uu.l00l00.vip-006
+  type: vless
+  server: ss.uu.l00l00.vip
+  port: 2096
+  uuid: ab88b2e0-3cfa-4625-8aa2-52b1a973d089
+  udp: true
+  encryption: none
+  tls: true
+  servername: id.vk.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇧🇾 Беларусь VLESS-144.31.131.7-001
-  - 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-002
+  - 🇷🇺 Россия VLESS-62.109.24.91-001
+  - 🇷🇺 Россия VLESS-217.16.31.193-002
+  - 🇩🇪 Германия VLESS-5.231.240.131-003
+  - 🇪🇸 Испания VLESS-es.menzyla.ru-004
+  - 🇩🇪 Германия VLESS-5.231.240.131-005
+  - 🇸🇨 SC VLESS-ss.uu.l00l00.vip-006
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇧🇾 Беларусь VLESS-144.31.131.7-001
-  - 🇬🇧 Великобритания VLESS-ee-tcp.h1.vpnprime.ru-002
+  - 🇷🇺 Россия VLESS-62.109.24.91-001
+  - 🇷🇺 Россия VLESS-217.16.31.193-002
+  - 🇩🇪 Германия VLESS-5.231.240.131-003
+  - 🇪🇸 Испания VLESS-es.menzyla.ru-004
+  - 🇩🇪 Германия VLESS-5.231.240.131-005
+  - 🇸🇨 SC VLESS-ss.uu.l00l00.vip-006
 rule-providers:
   ru-rules:
     type: http
