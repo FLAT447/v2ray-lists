@@ -4,21 +4,35 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия VLESS-62.109.24.91-001
+- name: 🇷🇺 Россия VLESS-95.167.57.40-001
   type: vless
-  server: 62.109.24.91
-  port: 9449
-  uuid: fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241
+  server: 95.167.57.40
+  port: 8444
+  uuid: e234d52d-b07a-4f49-91c4-dc704ee43c14
   udp: true
   encryption: none
   tls: true
-  servername: a.webcraft-lab.org
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision-udp443
+  reality-opts:
+    public-key: nOMWYHoXc-7jjG7opszDSvmGwQk9tWkLgQ_bnLPXAnU
+    short-id: 5e880b8b43771a4f
+- name: 🇪🇸 Испания VLESS-es.menzyla.ru-002
+  type: vless
+  server: es.menzyla.ru
+  port: 443
+  uuid: 61efbc97-887b-468b-bca3-b25005b81e51
+  udp: true
+  encryption: none
+  tls: true
+  servername: es.filezix.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ
-    short-id: cd02457b7409923f
-- name: 🇷🇺 Россия VLESS-217.16.31.193-002
+    public-key: GPqiWBYszlO27yHpw09at0QVptpRG_a1bqSZqob833I
+    short-id: e1fc0015ba318ec1
+- name: 🇷🇺 Россия VLESS-217.16.31.193-003
   type: vless
   server: 217.16.31.193
   port: 52265
@@ -34,49 +48,7 @@ proxies:
     grpc-service-name: grpc
   reality-opts:
     public-key: 1A6Rv3MjIbi_0B2WchTlrS2k2IkDw-UxmTuV6A6S3Ew
-- name: 🇩🇪 Германия VLESS-5.231.240.131-003
-  type: vless
-  server: 5.231.240.131
-  port: 8444
-  uuid: 11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf
-  udp: true
-  encryption: none
-  tls: true
-  servername: storage.yandex.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4
-    short-id: 9f3c71a2b8d4e5f6
-- name: 🇪🇸 Испания VLESS-es.menzyla.ru-004
-  type: vless
-  server: es.menzyla.ru
-  port: 443
-  uuid: 61efbc97-887b-468b-bca3-b25005b81e51
-  udp: true
-  encryption: none
-  tls: true
-  servername: es.filezix.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: GPqiWBYszlO27yHpw09at0QVptpRG_a1bqSZqob833I
-    short-id: e1fc0015ba318ec1
-- name: 🇩🇪 Германия VLESS-5.231.240.131-005
-  type: vless
-  server: 5.231.240.131
-  port: 2087
-  uuid: 11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf
-  udp: true
-  encryption: none
-  tls: true
-  servername: storage.yandex.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4
-    short-id: 9f3c71a2b8d4e5f6
-- name: 🇸🇨 SC VLESS-ss.uu.l00l00.vip-006
+- name: 🇷🇺 Россия VLESS-ss.uu.l00l00.vip-004
   type: vless
   server: ss.uu.l00l00.vip
   port: 2096
@@ -92,30 +64,74 @@ proxies:
     grpc-service-name: vless-grpc-reality
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: 🇩🇪 Германия VLESS-5.231.240.131-005
+  type: vless
+  server: 5.231.240.131
+  port: 2087
+  uuid: 11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf
+  udp: true
+  encryption: none
+  tls: true
+  servername: storage.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4
+    short-id: 9f3c71a2b8d4e5f6
+- name: 🇩🇪 Германия VLESS-5.231.240.131-006
+  type: vless
+  server: 5.231.240.131
+  port: 8444
+  uuid: 11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf
+  udp: true
+  encryption: none
+  tls: true
+  servername: storage.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4
+    short-id: 9f3c71a2b8d4e5f6
+- name: 🇷🇺 Россия VLESS-a.webcraft-lab.org-007
+  type: vless
+  server: a.webcraft-lab.org
+  port: 9449
+  uuid: fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241
+  udp: true
+  encryption: none
+  tls: true
+  servername: a.webcraft-lab.org
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ
+    short-id: cd02457b7409923f
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия VLESS-62.109.24.91-001
-  - 🇷🇺 Россия VLESS-217.16.31.193-002
-  - 🇩🇪 Германия VLESS-5.231.240.131-003
-  - 🇪🇸 Испания VLESS-es.menzyla.ru-004
+  - 🇷🇺 Россия VLESS-95.167.57.40-001
+  - 🇪🇸 Испания VLESS-es.menzyla.ru-002
+  - 🇷🇺 Россия VLESS-217.16.31.193-003
+  - 🇷🇺 Россия VLESS-ss.uu.l00l00.vip-004
   - 🇩🇪 Германия VLESS-5.231.240.131-005
-  - 🇸🇨 SC VLESS-ss.uu.l00l00.vip-006
+  - 🇩🇪 Германия VLESS-5.231.240.131-006
+  - 🇷🇺 Россия VLESS-a.webcraft-lab.org-007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия VLESS-62.109.24.91-001
-  - 🇷🇺 Россия VLESS-217.16.31.193-002
-  - 🇩🇪 Германия VLESS-5.231.240.131-003
-  - 🇪🇸 Испания VLESS-es.menzyla.ru-004
+  - 🇷🇺 Россия VLESS-95.167.57.40-001
+  - 🇪🇸 Испания VLESS-es.menzyla.ru-002
+  - 🇷🇺 Россия VLESS-217.16.31.193-003
+  - 🇷🇺 Россия VLESS-ss.uu.l00l00.vip-004
   - 🇩🇪 Германия VLESS-5.231.240.131-005
-  - 🇸🇨 SC VLESS-ss.uu.l00l00.vip-006
+  - 🇩🇪 Германия VLESS-5.231.240.131-006
+  - 🇷🇺 Россия VLESS-a.webcraft-lab.org-007
 rule-providers:
   ru-rules:
     type: http
