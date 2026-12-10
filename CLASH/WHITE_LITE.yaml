@@ -4,38 +4,21 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия VLESS-176.108.243.97-001
+- name: 🇷🇺 Россия VLESS-90.156.218.126-001
   type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  server: 90.156.218.126
+  port: 18563
+  uuid: 7e3b4184-f063-4625-8686-9f7ff82818b5
   udp: true
   encryption: none
   tls: true
-  servername: dl.google.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-- name: 🇷🇺 Россия VLESS-45.84.1.215-002
-  type: vless
-  server: 45.84.1.215
-  port: 443
-  uuid: 106a7dd1-8701-4016-82fb-eb75226390ff
-  udp: true
-  encryption: none
-  tls: true
-  servername: img.iknoweverything.wiki
+  servername: www.oracle.com
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM
-    short-id: f565c09921428117
-- name: 🇬🇧 Великобритания VLESS-b005aet.us9.hopnode.icu-003
+    public-key: aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc
+    short-id: 89e0494514ec
+- name: 🇬🇧 Великобритания VLESS-b005aet.us9.hopnode.icu-002
   type: vless
   server: b005aet.us9.hopnode.icu
   port: 443
@@ -49,24 +32,38 @@ proxies:
   reality-opts:
     public-key: pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU
     short-id: b362b8261b8be88f
+- name: 🇷🇺 Россия VLESS-45.84.1.215-003
+  type: vless
+  server: 45.84.1.215
+  port: 443
+  uuid: 106a7dd1-8701-4016-82fb-eb75226390ff
+  udp: true
+  encryption: none
+  tls: true
+  servername: img.iknoweverything.wiki
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM
+    short-id: f565c09921428117
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия VLESS-176.108.243.97-001
-  - 🇷🇺 Россия VLESS-45.84.1.215-002
-  - 🇬🇧 Великобритания VLESS-b005aet.us9.hopnode.icu-003
+  - 🇷🇺 Россия VLESS-90.156.218.126-001
+  - 🇬🇧 Великобритания VLESS-b005aet.us9.hopnode.icu-002
+  - 🇷🇺 Россия VLESS-45.84.1.215-003
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия VLESS-176.108.243.97-001
-  - 🇷🇺 Россия VLESS-45.84.1.215-002
-  - 🇬🇧 Великобритания VLESS-b005aet.us9.hopnode.icu-003
+  - 🇷🇺 Россия VLESS-90.156.218.126-001
+  - 🇬🇧 Великобритания VLESS-b005aet.us9.hopnode.icu-002
+  - 🇷🇺 Россия VLESS-45.84.1.215-003
 rule-providers:
   ru-rules:
     type: http
